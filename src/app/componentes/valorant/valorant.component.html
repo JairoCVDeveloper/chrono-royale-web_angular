@@ -1,0 +1,19 @@
+<div class="container-fluid">
+  <div class="row">
+    @for (agente of agentes.data; track agente.uuid){
+      <div class="card w-25 m-2">
+        <div class="card-header">
+          <img class="card-img" src="{{agente.fullPortrait}}" alt="{{agente.displayName}}">
+        </div>
+        <div class="card-body">
+          <h3>{{agente.displayName}}</h3>
+          <p>{{agente.role.displayName}}</p>
+          <p>{{agente.description}}</p>
+        </div>
+        <div class="card-footer">
+          <p>{{agente.releaseDate}}</p>
+        </div>
+      </div>
+      }
+  </div>
+</div>
